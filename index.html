@@ -31,7 +31,7 @@ a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 
 /* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:300;height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(1.25rem,4vw,3.5rem);background:rgba(13,14,18,0.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}
+nav{position:fixed;top:0;left:0;right:0;z-index:300;height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 1.25rem;background:rgba(13,14,18,0.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}
 .nav-logo{font-family:var(--mono);font-size:0.82rem;color:var(--blue);letter-spacing:0.04em;display:flex;align-items:center;gap:8px}
 .nav-dot{width:7px;height:7px;border-radius:50%;background:var(--teal);animation:pulse 2.5s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(0,229,195,.5)}70%{box-shadow:0 0 0 9px rgba(0,229,195,0)}100%{box-shadow:0 0 0 0 rgba(0,229,195,0)}}
@@ -40,11 +40,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;height:62px;display:flex;ali
 .nav-links a:hover{color:var(--txt)}
 .nav-cta{padding:8px 20px;background:linear-gradient(135deg,var(--blue2),var(--blue));color:#0d0e12 !important;font-weight:700 !important;border-radius:var(--r2);transition:opacity .2s !important}
 .nav-cta:hover{opacity:.85 !important}
-.ham{display:none;cursor:pointer;background:none;border:none;flex-direction:column;gap:5px;padding:4px}
-.ham span{display:block;width:22px;height:1.5px;background:var(--txt2)}
-.mob{display:none;position:fixed;top:62px;left:0;right:0;z-index:299;background:rgba(13,14,18,0.98);backdrop-filter:blur(20px);border-bottom:1px solid var(--line);padding:2rem clamp(1.25rem,4vw,3.5rem);flex-direction:column;gap:1.5rem}
-.mob a{font-family:var(--sans);font-size:1rem;font-weight:600;color:var(--txt2)}
-.mob.open{display:flex}
+.ham{display:none;cursor:pointer;background:none;border:none;flex-direction:column;gap:5px;padding:10px;z-index:400;-webkit-tap-highlight-color:transparent}
+.ham span{display:block;width:24px;height:2px;background:var(--txt);border-radius:2px}
+.mob{display:none;position:fixed;top:62px;left:0;right:0;width:100%;z-index:9999;background:#0d0e12;border-bottom:1px solid rgba(255,255,255,0.1);padding:1rem 1.5rem;flex-direction:column;gap:0}
+.mob a{font-family:var(--sans);font-size:1rem;font-weight:600;color:var(--txt2);padding:1rem 0;border-bottom:1px solid var(--line);display:block;-webkit-tap-highlight-color:transparent}
+.mob.open{display:flex;flex-direction:column}
 
 /* HERO */
 #hero{min-height:100vh;padding-top:62px;position:relative;overflow:hidden;display:flex;flex-direction:column}
@@ -339,7 +339,7 @@ footer{padding:2rem clamp(1.25rem,4vw,3.5rem);border-top:1px solid var(--line);d
   .lc-inner{grid-template-columns:1fr}
   .edu-grid{grid-template-columns:1fr}
   .rec-grid{grid-template-columns:1fr 1fr}
-  .contact-layout{grid-template-columns:1fr;gap:2rem}
+  .contact-layout{grid-template-columns:1fr !important;gap:1.5rem}
   .form-row{grid-template-columns:1fr 1fr}
 }
 
@@ -370,7 +370,7 @@ footer{padding:2rem clamp(1.25rem,4vw,3.5rem);border-top:1px solid var(--line);d
   .ach-bento{grid-template-columns:1fr}
   .ach-small-row{grid-template-columns:1fr 1fr}
   .rec-grid{grid-template-columns:1fr}
-  .contact-layout{grid-template-columns:1fr;gap:1.5rem}
+  .contact-layout{grid-template-columns:1fr !important;gap:1.5rem}
   .contact-form-wrap{padding:1.5rem}
   section{padding:3rem 1rem}
   .inn{padding:0}
@@ -379,6 +379,10 @@ footer{padding:2rem clamp(1.25rem,4vw,3.5rem);border-top:1px solid var(--line);d
 
 /* ── SMALL MOBILE ── */
 @media(max-width:480px){
+  .contact-layout{grid-template-columns:1fr !important;gap:1rem}
+  .contact-form-wrap{padding:1.25rem}
+  .contact-left .contact-big{font-size:1.8rem}
+  .contact-form-wrap h3{font-size:1.1rem}
   .hero-right{grid-template-columns:1fr}
   .hero-photo-card{grid-column:span 1}
   .hero-bento{grid-template-columns:1fr 1fr}
@@ -401,7 +405,7 @@ footer{padding:2rem clamp(1.25rem,4vw,3.5rem);border-top:1px solid var(--line);d
 .no-js .rv,.no-js .rvl,.no-js .rvr{opacity:1;transform:none}
 
 /* CONTACT FORM */
-.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;margin-top:2.5rem;text-align:left}
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;margin-top:2.5rem;text-align:left;width:100%}
 .contact-left .contact-big{font-family:var(--serif);font-size:clamp(2.2rem,5vw,3.8rem);color:var(--white);line-height:1.05;letter-spacing:-0.02em;margin-bottom:1rem}
 .contact-left .contact-big em{font-style:italic;color:var(--blue)}
 .contact-left .contact-sub{font-size:0.97rem;color:var(--txt2);line-height:1.75;margin-bottom:1.75rem}
@@ -411,11 +415,11 @@ footer{padding:2rem clamp(1.25rem,4vw,3.5rem);border-top:1px solid var(--line);d
 .contact-direct-item a{color:var(--blue);transition:opacity .2s}
 .contact-direct-item a:hover{opacity:0.7}
 .contact-direct-item svg{flex-shrink:0;color:var(--txt3)}
-.contact-form-wrap{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:2rem}
-.contact-form-wrap h3{font-family:var(--sans);font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:1.5rem}
+.contact-form-wrap{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.5rem;width:100%;overflow:hidden}
+.contact-form-wrap h3{font-family:var(--sans);font-size:1.3rem;font-weight:800;color:var(--white);margin-bottom:1.25rem;letter-spacing:-0.01em}
 .form-group{margin-bottom:1.1rem}
 .form-group label{display:block;font-family:var(--mono);font-size:0.68rem;color:var(--txt3);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.4rem}
-.form-group input,.form-group textarea{width:100%;background:var(--ink2);border:1px solid var(--line2);border-radius:8px;padding:0.75rem 1rem;font-family:var(--sans);font-size:0.92rem;color:var(--txt);outline:none;transition:border-color .2s;resize:none}
+.form-group input,.form-group textarea{width:100%;background:var(--ink2);border:1px solid var(--line2);border-radius:8px;padding:0.75rem 1rem;font-family:var(--sans);font-size:16px;color:var(--txt);outline:none;transition:border-color .2s;resize:none}
 .form-group input::placeholder,.form-group textarea::placeholder{color:var(--txt3)}
 .form-group input:focus,.form-group textarea:focus{border-color:var(--blue)}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:0.75rem}
@@ -908,32 +912,42 @@ footer{padding:2rem clamp(1.25rem,4vw,3.5rem);border-top:1px solid var(--line);d
   <div class="fmid"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
   <div class="fb"><a href="https://github.com/pbelegur" target="_blank">github.com/pbelegur</a></div>
 </footer>
-
 <script>
-const ham = document.getElementById('ham');
-const mob = document.getElementById('mob');
-ham.addEventListener('click', function() { mob.classList.toggle('open'); });
-function cm() { mob.classList.remove('open'); }
+// ── MOBILE NAV ──
+document.addEventListener('DOMContentLoaded', function() {
+  var ham = document.getElementById('ham');
+  var mob = document.getElementById('mob');
+  var isOpen = false;
 
-const revealEls = document.querySelectorAll('.rv, .rvl, .rvr');
-const observer = new IntersectionObserver(function(entries) {
-  entries.forEach(function(entry) {
-    if (entry.isIntersecting) { entry.target.classList.add('vis'); }
+  ham.addEventListener('click', function(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    isOpen = !isOpen;
+    mob.style.cssText = isOpen 
+      ? 'display:flex !important;flex-direction:column;position:fixed;top:62px;left:0;right:0;width:100%;background:#0d0e12;z-index:9999;padding:1rem 1.5rem;border-bottom:1px solid rgba(255,255,255,0.1)'
+      : 'display:none !important';
   });
-}, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
-revealEls.forEach(function(el) { observer.observe(el); });
 
-window.addEventListener('load', function() {
-  revealEls.forEach(function(el) {
-    const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight) { el.classList.add('vis'); }
+  // Close on link click
+  var mobLinks = mob.querySelectorAll('a');
+  mobLinks.forEach(function(link) {
+    link.addEventListener('click', function() {
+      isOpen = false;
+      mob.style.cssText = 'display:none !important';
+    });
   });
 });
 
-const sections = document.querySelectorAll('section[id]');
-const navLinks = document.querySelectorAll('.nav-links a');
+function cm() {
+  var mob = document.getElementById('mob');
+  mob.style.cssText = 'display:none !important';
+}
+
+// ── NAV ACTIVE HIGHLIGHT ──
+var sections = document.querySelectorAll('section[id]');
+var navLinks = document.querySelectorAll('.nav-links a');
 window.addEventListener('scroll', function() {
-  let current = '';
+  var current = '';
   sections.forEach(function(s) {
     if (window.scrollY >= s.offsetTop - 100) current = s.id;
   });
@@ -942,17 +956,16 @@ window.addEventListener('scroll', function() {
   });
 }, { passive: true });
 
-// Contact form
-const form = document.getElementById('contactForm');
+// ── CONTACT FORM ──
+var form = document.getElementById('contactForm');
 if (form) {
-  form.addEventListener('submit', function(e) {
+  form.onsubmit = function(e) {
     e.preventDefault();
-    const name = form.querySelector('[name="name"]').value;
-    const email = form.querySelector('[name="email"]').value;
-    const subject = form.querySelector('[name="subject"]').value || 'Message from portfolio';
-    const message = form.querySelector('[name="message"]').value;
-    const data = new FormData(form);
-    // Try Formspree first
+    var name = form.querySelector('[name="name"]').value;
+    var email = form.querySelector('[name="email"]').value;
+    var subject = form.querySelector('[name="subject"]').value || 'Message from portfolio';
+    var message = form.querySelector('[name="message"]').value;
+    var data = new FormData(form);
     fetch('https://formspree.io/f/mkoqvlql', {
       method: 'POST',
       body: data,
@@ -962,10 +975,15 @@ if (form) {
         form.style.display = 'none';
         document.getElementById('formSuccess').classList.add('show');
       } else {
-        // Fallback: open mailto
-        const body = 'Name: ' + name + '\nEmail: ' + email + '\n\n' + message;
+        var body = 'Name: ' + name + '\nEmail: ' + email + '\n\n' + message;
         window.location.href = 'mailto:pavangururaja99@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       }
     }).catch(function() {
-      // Offline fallback: open mailto
-     
+      var body = 'Name: ' + name + '\nEmail: ' + email + '\n\n' + message;
+      window.location.href = 'mailto:pavangururaja99@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    });
+  };
+}
+</script>
+</body>
+</html>
