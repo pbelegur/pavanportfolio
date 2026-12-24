@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pavanfolioport.netlify.app/sitemap.xml
