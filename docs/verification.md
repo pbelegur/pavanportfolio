@@ -29,3 +29,7 @@ The static package was checked again: all seven HTML pages have resolving local 
 The 29 linked GitHub source and evidence files checked via the connected reader were accessible. LinkedIn search indexed the supplied profile, but direct profile access could not be verified. The mailto link matches the supplied email; delivery was not tested. Netlify configuration parses as TOML with a root publish directory and no build command. Actual Netlify site settings and deployment behavior have not been tested.
 
 A final local Edge check covered all seven pages at 375 and 1440 CSS pixels with no page-level overflow, and the homepage and TensorServe entry views were visually inspected. At the time of this preflight, no deployment or push had been performed.
+
+## One-page layout update
+
+The homepage now presents experience, projects, education, certifications, technical stack and contact as expandable sections, with project details and TensorServe benchmarks on the same page. Previous project URLs remain available for existing bookmarks and are excluded from search indexing. Browser checks covered 320, 375, 768 and 1440 CSS pixels, section navigation, nested benchmark links, and keyboard activation. The supplied portrait was copied without EXIF metadata.

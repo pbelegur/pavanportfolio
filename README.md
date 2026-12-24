@@ -1,10 +1,10 @@
 # Pavan Gururaja — engineering portfolio
 
-A static portfolio with five project case studies and a custom 404 page. No build step or backend is required. The small project filter is progressive enhancement: all cards remain available with JavaScript disabled.
+A single-page portfolio with expandable experience, project case studies, education, certifications, technical stack and contact sections. Project benchmarks are included with TensorServe. The previous case-study URLs remain available for existing bookmarks but are excluded from search indexing. No build step or backend is required.
 
 ## Local preview
 
-From this directory run `python -m http.server 8000`, then open http://localhost:8000/. Project pages work through the same server. Shared styling and the optional filter live in `assets/css/site.css` and `assets/js/site.js`; each case study has an `index.html` under `projects/`. The architecture diagrams are editable semantic HTML with no remote rendering dependency.
+From this directory run `python -m http.server 8000`, then open http://localhost:8000/. Project pages work through the same server. Shared styling lives in `assets/css/site.css` and `assets/css/home.css`; `assets/js/home.js` opens sections for navigation and deep links. The `projects/` pages are retained as legacy URLs. The architecture diagrams are editable semantic HTML with no remote rendering dependency.
 
 ## Deployment
 
